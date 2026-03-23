@@ -1,9 +1,9 @@
-FROM php:8.4.15-apache
+FROM php:8.4.19-apache
 
 LABEL maintainer="Tomasz Fehrenbacher tomasz.fehrenbacher@gmx.de"
 
-ENV C5_VERSION=9.4.7
-ENV C5_URL=https://www.concretecms.org/download_file/8bbe8ad7-1b48-4f2e-9d7e-fcc9258385e7
+ENV C5_VERSION=9.4.8
+ENV C5_URL=https://www.concretecms.org/download_file/aff1b372-7877-4460-a11f-4313820c8432
 ENV C5_BASEDIR=/srv/app/public
 
 RUN mkdir -p "$C5_BASEDIR"
